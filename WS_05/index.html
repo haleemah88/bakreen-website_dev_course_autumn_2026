@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Columns</title>
+  <style>
+    .responsive-container {
+      display: flex;
+      gap: 16px;
+      width: 100%;
+    }
+
+    .column {
+      flex: 1;
+    }
+
+    @media (max-width: 600px) {
+      .responsive-container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="responsive-container">
+    <div class="column">Column 1</div>
+    <div class="column">Column 2</div>
+  </div>
+
+</body>
+</html>
+<body>
+
+    <h1>Responsive Design</h1>
+
+    <!-- Responsive Image -->
+    <img src="./images/image.jpg"
+         alt="Responsive Image"
+         class="responsive-image">
+
+</body>
