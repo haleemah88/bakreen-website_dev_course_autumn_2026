@@ -5,32 +5,97 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Responsive Columns</title>
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     .responsive-container {
       display: flex;
       gap: 16px;
-      width: 100%;
     }
 
     .column {
-      flex: 1;
+      width: 50%;
+      padding: 20px;
+      border: 1px solid #333;
     }
 
     @media (max-width: 600px) {
       .responsive-container {
         flex-direction: column;
       }
+
+      .column {
+        width: 100%;
+      }
     }
   </style>
 </head>
 <body>
-
   <div class="responsive-container">
     <div class="column">Column 1</div>
     <div class="column">Column 2</div>
   </div>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact Us</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="contact-container">
+
+        <h2>Get in Touch</h2>
+
+        <p>Please contact us using the form below.</p>
+
+        <form>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name">
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email">
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message"></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 My Website</p>
+    </footer>
 
 </body>
 </html>
+<body>
+
+    <h1>Welcome to My Website</h1>
+
+    <img src="./images/image.jpg"
+         alt="Responsive Image"
+         class="responsive-image">
+
+</body>
 <body>
 
     <h1>Responsive Design</h1>
@@ -41,6 +106,19 @@
          class="responsive-image">
 
 </body>
+<body>
+
+    <h1>Welcome to My Website</h1>
+
+    <img src="./images/image.jpg"
+         alt="Responsive Image"
+         class="responsive-image">
+
+</body>
+<link rel="stylesheet" href="./css/style.css">
+<img src="./images/image.jpg"
+     alt="Responsive Image"
+     class="responsive-image">
 
 <header>
     <h1>My Website</h1>
@@ -51,6 +129,7 @@
         <a href="contact.html">Contact</a>
     </nav>
 </header>
+<link rel="stylesheet" href="style.css
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -58,22 +137,32 @@
 
     <link rel="stylesheet" href="style.css">
 </head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
 
-    <h2>Responsive Design</h2>
+    <h1>Responsive Design</h1>
+
+    <h2>Media Query Example</h2>
 
     <div class="media-query-box">
         Resize the window to see the effect
     </div>
 
 </body>
+</html>
 <body>
 
-    <header>
-        <h1>My Website</h1>
-    </header>
+    <h1>Responsive Design</h1>
 
-    <!-- Responsive Navigation Bar -->
+    <h2>Responsive Navigation Bar</h2>
+
     <nav class="responsive-nav">
         <button class="menu-toggle">☰ Menu</button>
 

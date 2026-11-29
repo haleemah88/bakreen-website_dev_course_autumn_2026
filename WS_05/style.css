@@ -128,3 +128,81 @@ nav a:hover {
         display: block;
     }
 }
+
+/* =========================
+   CONTACT PAGE
+========================= */
+
+.contact-container {
+    max-width: 700px;
+    margin: auto;
+    padding: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+textarea {
+    min-height: 120px;
+}
+
+button {
+    padding: 12px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   GALLERY PAGE
+========================= */
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablet screens */
+@media screen and (max-width: 768px) {
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Mobile screens */
+@media screen and (max-width: 600px) {
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        padding: 10px;
+    }
+
+}
