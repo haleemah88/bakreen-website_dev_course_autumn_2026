@@ -33,3 +33,204 @@ section {
     border-radius: 8px;
     padding: 10px 25px;
 }
+
+/* General Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    background-color: #14213d;
+    padding: 15px;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #fca311 !important;
+}
+
+/* Hero Section */
+
+.hero-section {
+    background-color: #14213d;
+    color: white;
+    padding: 90px 0;
+}
+
+.hero-section h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.welcome-text {
+    color: #fca311;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero-description {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* Profile Image */
+
+.profile-image {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #fca311;
+    max-width: 100%;
+}
+
+/* Button */
+
+.btn-gold {
+    background-color: #fca311;
+    color: #14213d;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-gold:hover {
+    background-color: white;
+    color: #14213d;
+}
+
+/* Footer */
+
+.footer {
+    background-color: #14213d;
+    color: white;
+    padding: 20px;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .hero-section {
+        padding: 50px 15px;
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .profile-image {
+        width: 210px;
+        height: 210px;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .hero-section h1 {
+        font-size: 27px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+    }
+
+    .profile-image {
+        width: 180px;
+        height: 180px;
+    }
+
+}
+
+/* Responsive Images */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Project Cards */
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Responsive Layout */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 45px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .btn-gold {
+        width: 100%;
+        text-align: center;
+    }
+
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+}
